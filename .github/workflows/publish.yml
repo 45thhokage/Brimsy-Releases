@@ -1,0 +1,26 @@
+name: Publish
+
+# The build pushes a finished release to the `incoming` branch: one commit with its files in release/,
+# on top of main. This makes the release out of it and deletes the branch.
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version release/files/latest.json)
+          gh release create "v$version" release/files/* \
+            --title "Brimsy v$version" --notes-file release/notes.md \
+            --target "$(git rev-parse HEAD~1)" --latest
+          git push origin --delete incoming

@@ -1,0 +1,282 @@
+[
+  {
+    "version": "1.16.1",
+    "date": "2026-12-31",
+    "items": [
+      { "en": "Fixed: updates and this list load again. Brimsy now gets them from its public download page", "highlight": true }
+    ]
+  },
+  {
+    "version": "1.16.0",
+    "date": "2026-12-31",
+    "items": [
+      { "en": "Share files and text with your phone both ways, through LocalSend or any browser. The closed notch asks before anything arrives", "highlight": true },
+      { "en": "Send with Brimsy: right-click files in File Explorer while sharing is on", "highlight": true },
+      { "en": "A short tour shows what to try first and what each icon is. Settings → Start here opens it", "highlight": true },
+      { "en": "Pull an open panel to another edge, and hold an icon in the bottom row to rearrange your tools" },
+      { "en": "Freebuff usage counts cloud chats, the CLI and other PCs, and every current model has a price" },
+      { "en": "After a region screenshot the notch says where the picture went, and the Shelf takes text and links with Ctrl + V" },
+      { "en": "Fixed: the vault locks when left alone, and quitting clears a copied secret" },
+      { "en": "Fixed: no more rain icon on a dry, cloudy day" },
+      { "en": "Fixed: a failed update or a setting that could not be saved now says so" }
+    ]
+  },
+  {
+    "version": "1.15.0",
+    "date": "2026-12-27",
+    "items": [
+      { "en": "Pull the closed notch off its edge and drop it on any side of the screen. On the left and right it stands upright", "highlight": true },
+      { "en": "Alarm wheels: scroll, drag, click or type the time, and see how long each alarm has left", "highlight": true },
+      { "en": "Right-click the notch to open it, reach settings or quit. Brimsy no longer registers global keyboard shortcuts", "highlight": true },
+      { "en": "Start a new agent task in any folder, and open, install or set up Discord from its tool when there is no call" },
+      { "en": "When Claude's sign-in expires, Brimsy has Claude Code renew it and marks the last reading as old" },
+      { "en": "The Phone Link window can be resized and takes your accent; phone buttons stay visible without an accent color" },
+      { "en": "Fixed: a vault file that can't be read is reported, never treated as an empty vault" },
+      { "en": "Fixed: replies to an agent can't reach another session in the same folder, and an & in a folder name can't run a command" },
+      { "en": "Fixed: Discord asks for permission once, very large files reach the phone whole, and photos keep their rotation" },
+      { "en": "Fixed: CSV to Excel keeps long numbers and phone numbers as written, and text files open in their own encoding" }
+    ]
+  },
+  {
+    "version": "1.12.0",
+    "date": "2026-11-05",
+    "items": [
+      { "en": "Screenshots and region recording with audio, quality presets and a custom bitrate, plus an option to hide the notch from captures", "highlight": true },
+      { "en": "Native Phone Link pane and visual search from a screen region or the clipboard", "highlight": true },
+      { "en": "New At a glance settings page for what the closed notch shows, and a choice of screen edge", "highlight": true },
+      { "en": "Portfolio brokers, per-provider model usage, and remaining allowance with reset times" },
+      { "en": "Lighter builds and fixes for tooltips, header actions, microphone indicators and manual lyrics lookup" }
+    ]
+  },
+  {
+    "version": "1.11.0",
+    "date": "2026-10-27",
+    "items": [
+      { "en": "More accurate AI usage: reset windows show \"not confirmed\" instead of stale readings, and costs are priced per model", "highlight": true },
+      { "en": "Live T3 Code compaction in the notch and safer agent replies that never go to another folder", "highlight": true },
+      { "en": "Claude Code permission hooks replace guesses, and installed assistants are detected for you" },
+      { "en": "Quick Ask decodes long answers correctly and reports cut-off or refused ones" }
+    ]
+  },
+  {
+    "version": "1.10.0",
+    "date": "2026-10-25",
+    "items": [
+      { "en": "Full settings opens in its own window, with search, synced preferences and faster startup", "highlight": true },
+      { "en": "Shelf previews, copy paths and pins; clipboard favorites, search and optional history cleanup", "highlight": true },
+      { "en": "Optional synced lyrics in the collapsed notch, plus improved lyrics lookup and disk caching", "highlight": true },
+      { "en": "Alarms with a compact time picker, corrected focus timer startup, and network upload/download speeds" },
+      { "en": "Clearer AI usage icons and remaining-allowance rings, including while music plays" },
+      { "en": "GitHub contributions, favorite apps, broader world-clock search and conversion improvements" },
+      { "en": "Stats mode hides the audio equalizer and closed-notch background effects, keeping artwork and readings visible" }
+    ]
+  },
+  {
+    "version": "1.9.2",
+    "date": "2026-10-23",
+    "items": [
+      {
+        "en": "Updated desktop packaging and downloads"
+      },
+      {
+        "en": "Improved compatibility for existing settings, vaults, API keys and agent connections"
+      }
+    ]
+  },
+  {
+    "version": "1.9.1",
+    "date": "2026-10-22",
+    "items": [
+      {
+        "en": "The notch no longer checks the mouse 60 times a second: idle CPU use drops several times over, with hover still answering within a couple of milliseconds"
+      }
+    ]
+  },
+  {
+    "version": "1.9.0",
+    "date": "2026-10-22",
+    "items": [
+      {
+        "en": "Agent questions: answer Claude Code, Codex and T3 Code questions right from the notch"
+      },
+      {
+        "en": "Tool permissions (off by default): Allow, Always allow or Deny Claude Code prompts from the notch"
+      },
+      {
+        "en": "Ask now replies to running sessions and starts new tasks; the old chat is called Quick Ask"
+      },
+      {
+        "en": "Where was I (off by default): a card summarising what your agents did while you were away"
+      },
+      {
+        "en": "OpenCode and pi sessions join the Now list and the closed notch"
+      },
+      {
+        "en": "World clock: pick from 500+ cities, including Los Angeles, San Diego and Seattle"
+      },
+      {
+        "en": "Weather shows UV index and US air quality (AQI)"
+      },
+      {
+        "en": "Wider AI Usage panel and calmer finished-task marks in the closed notch"
+      }
+    ]
+  },
+  {
+    "version": "1.7.2",
+    "date": "2026-10-16",
+    "items": [
+      {
+        "en": "New world clock next to the timer - add and remove cities"
+      },
+      {
+        "en": "Clipboard entries can be pinned and stay on top"
+      },
+      {
+        "en": "Brightness slider now controls external monitors too"
+      },
+      {
+        "en": "Send shelf files to your phone via QR code - no account needed"
+      },
+      {
+        "en": "Stats in the closed notch: FPS, CPU, GPU, RAM, net and clock"
+      }
+    ]
+  },
+  {
+    "version": "1.7.1",
+    "date": "2026-10-16",
+    "items": [
+      {
+        "en": "Text recognition now tries the English model first - reads English screenshots better"
+      },
+      {
+        "en": "Mouse wheel over sideways-scrolling cards (e.g. clipboard) no longer flips tools"
+      }
+    ]
+  },
+  {
+    "version": "1.7.0",
+    "date": "2026-10-11",
+    "items": [
+      {
+        "en": "New Appearance tool: notch background effects (visualizer, aurora, night sky and more), colours, glass material and edge glow"
+      },
+      {
+        "en": "Bluetooth devices with battery levels, a brightness slider, plus lock and sleep in the overview"
+      },
+      {
+        "en": "Text recognition for clipboard images – fully offline"
+      },
+      {
+        "en": "Icons and subtext can be brightened, everything stays readable on a white notch too"
+      }
+    ]
+  },
+  {
+    "version": "1.6.0",
+    "date": "2026-10-09",
+    "items": [
+      {
+        "en": "Far less memory while the notch is closed – about 80 instead of 300 MB"
+      },
+      {
+        "en": "Quieter in the background: barely any processor use while idle"
+      },
+      {
+        "en": "Turned-off tools like Hardware or Clipboard no longer run in the background"
+      },
+      {
+        "en": "A thin line instead of the notch as your everyday look – a finished timer still pops open"
+      },
+      {
+        "en": "Coming next: version 2.0.0 with lots of new things. The closed notch will show much more – downloads and updates, app status, progress of Claude Code and other AI CLIs, widgets and more",
+        "highlight": true
+      }
+    ]
+  },
+  {
+    "version": "1.5.0",
+    "date": "2026-10-07",
+    "items": [
+      {
+        "en": "Volume per app in the player – like the Windows mixer"
+      },
+      {
+        "en": "Click the cover or title to open the app that's playing"
+      },
+      {
+        "en": "Temperature in °C or °F, clock in 24 or 12 hours"
+      },
+      {
+        "en": "Presentation mode: hides clipboard, balances and vault while you share your screen"
+      },
+      {
+        "en": "What's new, right here – including versions you skipped"
+      },
+      {
+        "en": "Focus mode as a thin line at the edge – and on/off right from the tray menu"
+      },
+      {
+        "en": "Clicks right below the notch no longer get lost"
+      },
+      {
+        "en": "Clipboard images use far less memory"
+      },
+      {
+        "en": "Covers change smoothly, in the closed notch and in the player"
+      }
+    ]
+  },
+  {
+    "version": "1.2.1",
+    "date": "2026-10-05",
+    "items": [
+      {
+        "en": "Album covers from Spotifast show up"
+      },
+      {
+        "en": "Smoother animations when opening and closing"
+      },
+      {
+        "en": "Discord guide now includes the http://localhost redirect"
+      }
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "date": "2026-10-05",
+    "items": [
+      {
+        "en": "Unlock the vault with Windows Hello – face, fingerprint or Windows PIN"
+      },
+      {
+        "en": "Additionally AES-256 encrypted via the security chip (TPM)"
+      }
+    ]
+  },
+  {
+    "version": "1.1.0",
+    "date": "2026-10-05",
+    "items": [
+      {
+        "en": "New: vault for passwords and 2FA codes, encrypted on your PC"
+      },
+      {
+        "en": "Add 2FA with a screenshot of the QR code and Ctrl + V"
+      },
+      {
+        "en": "Copied passwords stay out of every history and clear after 30 s"
+      }
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-10-05",
+    "items": [
+      {
+        "en": "First release"
+      }
+    ]
+  }
+]
