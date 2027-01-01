@@ -1,9 +1,16 @@
 [
   {
+    "version": "1.17.1",
+    "date": "2026-12-31",
+    "items": [
+      { "en": "The price is now $16.99 once or $6.99 a month, after the same 7 free days", "highlight": true }
+    ]
+  },
+  {
     "version": "1.17.0",
     "date": "2026-12-31",
     "items": [
-      { "en": "Brimsy is now paid: free for 7 days from today, then $14.99 once or $4.99 a month. No card or account for the trial", "highlight": true },
+      { "en": "Brimsy is now paid: free for 7 days, then a one-time or monthly license. No card or account for the trial", "highlight": true },
       { "en": "One license key works on up to 3 PCs. Buy it or enter it under Settings → General → License", "highlight": true },
       { "en": "Without a license, your vault, notes, to-dos and settings still open" }
     ]
