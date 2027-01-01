@@ -24,7 +24,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/45thhokage/Brimsy-Releases/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-E8553F?style=for-the-badge&logoColor=white"></a>
+  <a href="https://github.com/45thhokage/Brimsy-Releases/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-E8553F?style=for-the-badge&logoColor=white"></a><br>
+  <b>Free for 7 days</b>, then $14.99 once or $4.99 a month.
 </p>
 
 <table align="center">
@@ -117,6 +118,19 @@
 
 </details>
 
+## Price
+
+Every tool is free for 7 days, with no card and no account. After that, Brimsy needs a license:
+
+| | Price | |
+|---|---|---|
+| **Lifetime** | $14.99 once | [Buy](https://buy.polar.sh/polar_cl_Kmbw8SnVqWlJtHUVu5KQ2YHR4Wxt8Vjssjrqe3rbDTU) |
+| **Monthly** | $4.99 a month | [Subscribe](https://buy.polar.sh/polar_cl_teobVkoNM1IT5egksxsrKN8BFE6BShexFRY4A0bbES0) |
+
+Sales tax may be added at checkout. You get a license key when you pay: paste it into Brimsy, or enter it under **Settings → General → License**. One key works on up to 3 PCs. Invoices, your key and ending a subscription are on [your purchases page](https://polar.sh/nova-labs/portal).
+
+Without a license, your vault, notes, to-dos and settings still open.
+
 ## First steps
 
 | To | Do this |
@@ -138,6 +152,7 @@ Brimsy has no account, no server of its own and no analytics. Settings, notes an
 It goes online for the tools you use, directly to the service behind them:
 
 - **Updates:** one anonymous request a day to this project's download page.
+- **License:** once you enter a key, it is checked with Polar, the shop that sells Brimsy. The app sends the key and the date you entered it, no name and no details about your PC.
 - **Weather:** Open-Meteo. Until you pick a city, your approximate location is looked up from your IP address.
 - **Hardware:** your public IP address is looked up when you open the tool, and shown blurred.
 - **Lyrics, AI, Portfolio, Discord and GitHub:** their own services, once you use or connect them.
