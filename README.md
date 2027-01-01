@@ -8,10 +8,10 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h3>23</h3>tools in one notch<br><sub>show only the ones you use</sub></td>
-    <td align="center" width="25%"><h3>4</h3>screen edges<br><sub>drag it to any of them</sub></td>
-    <td align="center" width="25%"><h3>8</h3>animated backgrounds<br><sub>or plain black</sub></td>
-    <td align="center" width="25%"><h3>0</h3>accounts or trackers<br><sub>your data stays on your PC</sub></td>
+    <td align="center" valign="top" width="25%"><h3>23</h3>tools in one notch<br><sub>show only what you use</sub></td>
+    <td align="center" valign="top" width="25%"><h3>4</h3>screen edges<br><sub>drag it to any of them</sub></td>
+    <td align="center" valign="top" width="25%"><h3>8</h3>backgrounds<br><sub>animated, or plain black</sub></td>
+    <td align="center" valign="top" width="25%"><h3>0</h3>accounts or trackers<br><sub>your data stays on your PC</sub></td>
   </tr>
 </table>
 
@@ -29,9 +29,9 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><a href="docs/readme/tour.mp4"><img alt="Point at it, pick a tool, move on" src="docs/readme/tour.webp" width="100%"></a><br><sub>Point at it, pick a tool, move on</sub></td>
-    <td align="center" width="33%"><a href="docs/readme/phone.mp4"><img alt="Your phone sends a file" src="docs/readme/phone.webp" width="100%"></a><br><sub>Your phone sends a file</sub></td>
-    <td align="center" width="33%"><a href="docs/readme/looks.mp4"><img alt="One notch, many looks" src="docs/readme/looks.webp" width="100%"></a><br><sub>One notch, many looks</sub></td>
+    <td align="center" width="33%"><a href="docs/readme/tour.webp"><img alt="Point at it, pick a tool, move on" src="docs/readme/tour.webp" width="100%"></a><br><sub>Point at it, pick a tool, move on</sub></td>
+    <td align="center" width="33%"><a href="docs/readme/phone.webp"><img alt="Your phone sends a file" src="docs/readme/phone.webp" width="100%"></a><br><sub>Your phone sends a file</sub></td>
+    <td align="center" width="33%"><a href="docs/readme/looks.webp"><img alt="One notch, many looks" src="docs/readme/looks.webp" width="100%"></a><br><sub>One notch, many looks</sub></td>
   </tr>
 </table>
 
