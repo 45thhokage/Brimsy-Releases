@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/45thhokage/Brimsy-Releases/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-E8553F?style=for-the-badge&logoColor=white"></a><br>
-  <b>Free for 7 days</b>, then $14.99 once or $4.99 a month.
+  <b>Free for 7 days</b>, then $16.99 once or $6.99 a month.
 </p>
 
 <table align="center">
@@ -124,8 +124,8 @@ Every tool is free for 7 days, with no card and no account. After that, Brimsy n
 
 | | Price | |
 |---|---|---|
-| **Lifetime** | $14.99 once | [Buy](https://buy.polar.sh/polar_cl_Kmbw8SnVqWlJtHUVu5KQ2YHR4Wxt8Vjssjrqe3rbDTU) |
-| **Monthly** | $4.99 a month | [Subscribe](https://buy.polar.sh/polar_cl_teobVkoNM1IT5egksxsrKN8BFE6BShexFRY4A0bbES0) |
+| **Lifetime** | $16.99 once | [Buy](https://buy.polar.sh/polar_cl_Kmbw8SnVqWlJtHUVu5KQ2YHR4Wxt8Vjssjrqe3rbDTU) |
+| **Monthly** | $6.99 a month | [Subscribe](https://buy.polar.sh/polar_cl_teobVkoNM1IT5egksxsrKN8BFE6BShexFRY4A0bbES0) |
 
 Sales tax may be added at checkout. You get a license key when you pay: paste it into Brimsy, or enter it under **Settings → General → License**. One key works on up to 3 PCs. Invoices, your key and ending a subscription are on [your purchases page](https://polar.sh/nova-labs/portal).
 
